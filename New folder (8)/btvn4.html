@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <!DOCTYPE html>
+    <html lang="vi">
+      <head>
+        <meta charset="UTF-8" />
+        <title>Biểu mẫu đăng ký</title>
+      </head>
+      <body>
+        <form action="#" method="post">
+          <table border="0" cellpadding="5">
+            <tr>
+              <td>Họ và tên:</td>
+              <td><input type="text" name="fullname" size="30" /></td>
+            </tr>
+
+            <tr>
+              <td>Ngày sinh:</td>
+              <td><input type="date" name="dob" /></td>
+            </tr>
+
+            <tr>
+              <td>Giới tính:</td>
+              <td>
+                <input type="radio" id="nam" name="gender" value="Nam" />
+                <label for="nam">Nam</label>
+                <input type="radio" id="nu" name="gender" value="Nữ" />
+                <label for="nu">Nữ</label>
+              </td>
+            </tr>
+
+            <tr>
+              <td>Số căn cước công dân:</td>
+              <td><input type="text" name="id_card" size="30" /></td>
+            </tr>
+
+            <tr>
+              <td>Ngày cấp:</td>
+              <td><input type="date" name="id_date" /></td>
+            </tr>
+
+            <tr>
+              <td>Nơi cấp:</td>
+              <td><input type="text" name="id_place" size="30" /></td>
+            </tr>
+
+            <tr>
+              <td>Số điện thoại:</td>
+              <td><input type="tel" name="phone" size="30" /></td>
+            </tr>
+
+            <tr>
+              <td>Email:</td>
+              <td><input type="email" name="email" size="30" /></td>
+            </tr>
+
+            <tr>
+              <td>Địa chỉ thường trú:</td>
+              <td>
+                <textarea
+                  name="permanent_address"
+                  rows="3"
+                  cols="32"
+                ></textarea>
+              </td>
+            </tr>
+
+            <tr>
+              <td>Địa chỉ tạm trú:</td>
+              <td>
+                <textarea
+                  name="temporary_address"
+                  rows="3"
+                  cols="32"
+                ></textarea>
+              </td>
+            </tr>
+
+            <tr>
+              <td>Loại căn cước công dân:</td>
+              <td>
+                <input type="radio" id="cccd_moi" name="id_type" value="Mới" />
+                <label for="cccd_moi">Căn cước công dân mới</label>
+                <input type="radio" id="cccd_cu" name="id_type" value="Cũ" />
+                <label for="cccd_cu">Căn cước công dân cũ</label>
+              </td>
+            </tr>
+
+            <tr>
+              <td>Dân tộc:</td>
+              <td><input type="text" name="ethnic" size="30" /></td>
+            </tr>
+
+            <tr>
+              <td>Tôn giáo:</td>
+              <td><input type="text" name="religion" size="30" /></td>
+            </tr>
+
+            <tr>
+              <td>Quốc tịch:</td>
+              <td>
+                <input
+                  type="text"
+                  name="nationality"
+                  value="Việt Nam"
+                  size="30"
+                />
+              </td>
+            </tr>
+
+            <tr>
+              <td>Họ tên cha/mẹ:</td>
+              <td><input type="text" name="parents_name" size="30" /></td>
+            </tr>
+
+            <tr>
+              <td>Số CMND/CCCD của cha/mẹ:</td>
+              <td><input type="text" name="parents_id" size="30" /></td>
+            </tr>
+
+            <tr>
+              <td>Tỉnh/Thành phố:</td>
+              <td>
+                <select name="city">
+                  <option value="">Chọn Tỉnh/Thành phố</option>
+                  <option value="hanoi">Hà Nội</option>
+                  <option value="hcm">TP. Hồ Chí Minh</option>
+                  <option value="danang">Đà Nẵng</option>
+                </select>
+              </td>
+            </tr>
+
+            <tr>
+              <td colspan="2">
+                <button type="submit">Gửi thông tin</button>
+              </td>
+            </tr>
+          </table>
+        </form>
+      </body>
+    </html>
+  </body>
+</html>

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <fieldset>
+      <legend>
+        <h3>thêm thông tin sinh viên</h3>
+      </legend>
+      <form>
+        <div>
+          <label for="fullname">họ và tên</label>
+          <input id="fullname" type="text" placeholder="nhập họ và tên" />
+        </div>
+
+        <br />
+
+        <div>
+          <label for="fullname">số điện thoại</label>
+          <input id="fullname" type="tel" placeholder="nhập họ và tên" />
+        </div>
+        <div>
+          <label for="email">email</label>
+          <input id="email" type="email" placeholder="nhập email" />
+        </div>
+        <br />
+        <div>
+          <label for="password">mật khẩu</label>
+          <input id="password" type="password" placeholder="nhập mật khẩu" />
+        </div>
+        <br />
+        <div>
+          <label for="gender">giới tính</label>
+          <input checked id="gender" type="radio" name="gender" /> Nam
+          <input id="gender" type="radio" name="gender" /> Nữ
+        </div>
+        <br />
+        <div>
+          <label for="hobbies">sở thích</label>
+          <input checked type="checkbox" name="hobbies" /> Đọc sách
+          <input type="checkbox" name="hobbies" /> Nghe nhạc
+          <input type="checkbox" name="hobbies" /> Xem phim
+        </div>
+        <br />
+        <div>
+          <label for="dateOfBirth">ngày sinh</label>
+          <input id="dateOfBirth" type="date" />
+        </div>
+        <br />
+
+        <div>
+          <label for="">tỉnh/thành phố</label>
+          <select>
+            <option value="">Hà Nội</option>
+            <option value="">Ninh Bình</option>
+            <option value="">Nam Định</option>
+            <option value="">Thái Bình</option>
+            <option value="">Hải Phòng</option>
+          </select>
+        </div>
+        <br />
+        <div>
+          <label for="">Tiến độ học tập</label>
+          <input type="range" />
+        </div>
+        <br />
+        <div>
+          <input type="button" value="hủy" />
+          <input type="reset" value="làm mới" />
+          <input type="submit" value="thêm sinh viên" />
+        </div>
+      </form>
+    </fieldset>
+  </body>
+</html>

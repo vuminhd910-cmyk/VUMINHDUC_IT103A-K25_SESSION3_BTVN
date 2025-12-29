@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <!DOCTYPE html>
+    <html lang="vi">
+      <head>
+        <meta charset="UTF-8" />
+        <title>Đăng ký hội viên</title>
+      </head>
+      <body>
+        <form method="post">
+          <table border="0" cellpadding="5">
+            <tr>
+              <td>Họ và tên:</td>
+              <td><input type="text" name="fullname" size="30" /></td>
+            </tr>
+
+            <tr>
+              <td>Ngày sinh:</td>
+              <td><input type="date" name="dob" /></td>
+            </tr>
+
+            <tr>
+              <td>Giới tính:</td>
+              <td>
+                <label for="nam">Nam</label>
+                <input type="radio" id="nam" name="gender" value="Nam" />
+                <label for="nu">Nữ</label>
+                <input type="radio" id="nu" name="gender" value="Nữ" />
+              </td>
+            </tr>
+
+            <tr>
+              <td>Số điện thoại:</td>
+              <td><input type="tel" name="phone" size="30" /></td>
+            </tr>
+
+            <tr>
+              <td>Email:</td>
+              <td><input type="email" name="email" size="30" /></td>
+            </tr>
+
+            <tr>
+              <td>Tên công ty:</td>
+              <td><input type="text" name="company" size="30" /></td>
+            </tr>
+
+            <tr>
+              <td>Vai trò trong công ty:</td>
+              <td>
+                <select name="role">
+                  <option value="ceo">Giám đốc điều hành (CEO)</option>
+                  <option value="manager">Quản lý</option>
+                  <option value="staff">Nhân viên</option>
+                </select>
+              </td>
+            </tr>
+
+            <tr>
+              <td>Quy mô công ty:</td>
+              <td>
+                <select name="scale">
+                  <option value="small">Doanh nghiệp nhỏ</option>
+                  <option value="medium">Doanh nghiệp vừa</option>
+                  <option value="large">Doanh nghiệp lớn</option>
+                </select>
+              </td>
+            </tr>
+
+            <tr>
+              <td>Ngành nghề công ty:</td>
+              <td><input type="text" name="industry" size="30" /></td>
+            </tr>
+
+            <tr>
+              <td>Lý do tham gia câu lạc bộ:</td>
+              <td><textarea name="reason" rows="3" cols="32"></textarea></td>
+            </tr>
+
+            <tr>
+              <td>Kinh nghiệm lãnh đạo:</td>
+              <td>
+                <textarea name="experience" rows="3" cols="32"></textarea>
+              </td>
+            </tr>
+
+            <tr>
+              <td>Mục tiêu khi tham gia câu lạc bộ:</td>
+              <td><textarea name="goal" rows="3" cols="32"></textarea></td>
+            </tr>
+
+            <tr>
+              <td>Chương trình sự kiện mong muốn tham gia:</td>
+              <td>
+                <input
+                  type="checkbox"
+                  id="net"
+                  name="event"
+                  value="Networking"
+                />
+                <label for="net">Networking</label>
+                <input
+                  type="checkbox"
+                  id="work"
+                  name="event"
+                  value="Workshops"
+                />
+                <label for="work">Workshops</label>
+                <input type="checkbox" id="sem" name="event" value="Hội thảo" />
+                <label for="sem">Hội thảo</label>
+              </td>
+            </tr>
+
+            <tr>
+              <td>Đăng ký nhận bản tin:</td>
+              <td>
+                <label for="news">Có</label>
+                <input type="checkbox" id="news" name="newsletter" />
+              </td>
+            </tr>
+
+            <tr>
+              <td colspan="2">
+                <button type="submit">Đăng ký hội viên</button>
+              </td>
+            </tr>
+          </table>
+        </form>
+      </body>
+    </html>
+  </body>
+</html>

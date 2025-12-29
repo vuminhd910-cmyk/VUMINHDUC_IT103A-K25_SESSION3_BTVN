@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <fieldset>
+      <legend>
+        <h3>Đăng ký sinh viên mới</h3>
+      </legend>
+      <form>
+        <div>
+          <label for="fullname">họ và tên</label>
+          <input
+            value="Lê Văn Hùng"
+            id="fullname"
+            type="text"
+            placeholder="nhập họ và tên"
+          />
+        </div>
+        <br />
+        <div>
+          <label for="dateOfBirth">ngày sinh</label>
+          <input id="dateOfBirth" type="date" />
+        </div>
+        <br />
+        <div>
+          <label for="date">tháng năm nhập học</label>
+          <input value="2023-09" id="date" type="month" />
+        </div>
+        <br />
+        <div>
+          <label for="time study">thời gian học</label>
+          <input value="08:00" id="time study" type="time" />
+        </div>
+        <br />
+        <div>
+          <label for="gender">giới tính</label>
+          <input checked id="gender" type="radio" name="gender" /> Nam
+          <input id="gender" type="radio" name="gender" /> Nữ
+          <input id="gender" type="radio" name="gender" /> Khác
+        </div>
+        <br />
+        <div>
+          <label for="email">email</label>
+          <input id="email" type="email" placeholder="nhập email" />
+        </div>
+        <br />
+        <div>
+          <label for="password">mật khẩu</label>
+          <input id="password" type="password" placeholder="nhập mật khẩu" />
+        </div>
+        <br />
+        <div>
+          <label for="Mục tiêu học tập">Mục tiêu học tập</label>
+          <textarea id="Mục tiêu học tập" rows="10" cols="50">
+Muốn trở thành lập tình viên chuyên nghiệp</textarea
+          >
+        </div>
+        <br />
+        <div>
+          <label for="">Cơ Sở</label>
+          <select>
+            <option value="">Hà Nội</option>
+            <option value="">Ninh Bình</option>
+            <option value="">Nam Định</option>
+            <option value="">Thái Bình</option>
+            <option value="">Hải Phòng</option>
+          </select>
+        </div>
+        <br />
+        <div>
+          <label for="ảnh thẻ sinh viên">ảnh thẻ sinh viên</label>
+          <button>choose File</button>
+          <label for="No file chosen">No file chosen</label>
+        </div>
+        <br />
+        <div>
+          <label for="favourite subject">Môn học yêu thích </label>
+          <input checked type="checkbox" name="favourite subject" /> Toán học
+          <input type="checkbox" name="favourite subject" /> Lập trình
+          <input type="checkbox" name="favourite subject" /> Tiếng Anh
+          <input type="checkbox" name="favourite subject" /> Vật lý
+        </div>
+        <br />
+        <div>
+          <label for="">Tiến độ học tập</label>
+          <input type="range" />
+        </div>
+        <br />
+        <div>
+          <label for="Năm học thứ ">Năm học thứ </label>
+          <input value="2" id="Năm học thứ " type="number" />
+        </div>
+        <br />
+        <div>
+          <label for="Tìm kiếm khóa học">Tìm kiếm khóa học</label>
+          <input
+            value="Khoa học máy tính"
+            id="Tìm kiếm khóa học"
+            type="search"
+          />
+        </div>
+        <br />
+        <div>
+          <label for="">Màu sắc yêu thích</label>
+          <input type="color" />
+        </div>
+        <br />
+        <div>
+          <input type="button" value="hủy" />
+          <input type="reset" value="làm mới" />
+          <input type="submit" value="gửi" />
+        </div>
+      </form>
+    </fieldset>
+  </body>
+</html>
